@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能仓储管理系统 - 首页</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 顶部导航栏 -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">智能仓储管理系统</h1>
+                <nav class="main-nav">
+                    <a href="index.html" class="nav-item active">首页</a>
+                    <a href="inventory.html" class="nav-item">一盘货管理</a>
+                    <a href="allocation.html" class="nav-item">智能分仓</a>
+                    <a href="order-split.html" class="nav-item">订单合拆</a>
+                    <a href="fulfillment.html" class="nav-item">履约看板</a>
+                </nav>
+                <div class="user-info">
+                    <span>运营员</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <div class="dashboard">
+                <h2 class="page-title">核心监控看板</h2>
+                
+                <!-- 核心数据卡片 -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-label">今日履约订单数</div>
+                        <div class="stat-value">1,234</div>
+                        <div class="stat-change">↑ 12%</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">待处理异常数</div>
+                        <div class="stat-value warning">23</div>
+                        <div class="stat-change">↓ 5%</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">清关完成率</div>
+                        <div class="stat-value">98.5%</div>
+                        <div class="stat-change">↑ 2.1%</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">配送签收率</div>
+                        <div class="stat-value">96.2%</div>
+                        <div class="stat-change">↑ 1.8%</div>
+                    </div>
+                </div>
+
+                <!-- 快捷入口 -->
+                <div class="quick-actions">
+                    <h3 class="section-title">快捷入口</h3>
+                    <div class="action-grid">
+                        <a href="inventory.html" class="action-card">
+                            <div class="action-icon"></div>
+                            <div class="action-title">库存看板</div>
+                            <div class="action-desc">查看全仓全SKU库存</div>
+                        </a>
+                        <a href="allocation.html" class="action-card">
+                            <div class="action-icon"></div>
+                            <div class="action-title">智能分仓</div>
+                            <div class="action-desc">待处理订单分仓</div>
+                        </a>
+                        <a href="order-split.html" class="action-card">
+                            <div class="action-icon"></div>
+                            <div class="action-title">订单合拆</div>
+                            <div class="action-desc">管理订单拆分合并</div>
+                        </a>
+                        <a href="fulfillment.html" class="action-card">
+                            <div class="action-icon"></div>
+                            <div class="action-title">履约看板</div>
+                            <div class="action-desc">监控订单履约状态</div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 预警信息 -->
+                <div class="alerts-section">
+                    <h3 class="section-title">库存预警</h3>
+                    <div class="alert-list">
+                        <div class="alert-item urgent">
+                            <div class="alert-icon"></div>
+                            <div class="alert-content">
+                                <div class="alert-title">SKU12345在德国仓在库量仅20件，低于安全值50件</div>
+                                <div class="alert-time">2分钟前</div>
+                            </div>
+                            <a href="inventory-alert.html" class="btn btn-primary btn-sm">立即处理</a>
+                        </div>
+                        <div class="alert-item normal">
+                            <div class="alert-icon"></div>
+                            <div class="alert-content">
+                                <div class="alert-title">SKU67890在广州仓在库量仅80件，低于安全值100件</div>
+                                <div class="alert-time">15分钟前</div>
+                            </div>
+                            <a href="inventory-alert.html" class="btn btn-primary btn-sm">立即处理</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+
